@@ -1,8 +1,8 @@
 # 万灯渡 · 雨龙谣
 
-[**进入互动电影**](https://15033032489.github.io/yulongyao/)　·　[叩窗](https://15033032489.github.io/yulongyao/?scene=window)　·　[在云里画一道闪电](https://15033032489.github.io/yulongyao/?scene=storm)　·　[托起黎明](https://15033032489.github.io/yulongyao/?scene=dawn)
+[**进入互动电影**](https://15033032489.github.io/yulongyao/)　·　[流萤](https://15033032489.github.io/yulongyao/?scene=fireflies)　·　[叩窗](https://15033032489.github.io/yulongyao/?scene=window)　·　[在云里画一道闪电](https://15033032489.github.io/yulongyao/?scene=storm)　·　[托起黎明](https://15033032489.github.io/yulongyao/?scene=dawn)
 
-[![临窗招手的提灯人和灯鲤](crossing.jpg)](https://15033032489.github.io/yulongyao/)
+[![流萤绕月，灯鲤引路](crossing.jpg)](https://15033032489.github.io/yulongyao/)
 
 有一盏灯，游了三千里来找你。
 
@@ -10,6 +10,7 @@
 
 | 从这里出发 | 可以试试 |
 | --- | --- |
+| [花信](https://15033032489.github.io/yulongyao/?scene=petals) · [流萤](https://15033032489.github.io/yulongyao/?scene=fireflies) · [枫晚](https://15033032489.github.io/yulongyao/?scene=maple) · [雪渡](https://15033032489.github.io/yulongyao/?scene=snow) | 按住起风，拂过花枝。松开手看雪落上伞面，或在夜色里兜起一把萤火。 |
 | [临窗](https://15033032489.github.io/yulongyao/?scene=window) | 拖动灯鲤去拜访六户人家。点「下一处」换景，点「回船上」接着游。 |
 | [雨夜](https://15033032489.github.io/yulongyao/?scene=storm) | 从云端划向水面，松手，听雷声越过远山。 |
 | [逐日](https://15033032489.github.io/yulongyao/?scene=daybreak) | 拖住日月，左右挪动光，上下推移昼夜。 |
@@ -21,6 +22,6 @@
 
 在长街上点「停舟」，再点「叩窗」，也能遇见这些人。试着在桥下划过水面，看看光先到谁手里。
 
-桌面端可按 L 叩窗、Y 云游、N 换航线、T 拨动天色、X 唤雨、V 留影、H 查看当前操作。建议使用支持 WebGL 2 的浏览器。首次触碰后开启声音。分享时复制上面的链接。
+桌面端可按 L 叩窗、Y 云游、N 换航线、T 拨动天色、X 唤雨、Q 换季、V 留影、H 查看当前操作。建议使用支持 WebGL 2 的浏览器。首次触碰后开启声音。分享时复制上面的链接。
 
 [下载单文件离线版与剧照](https://github.com/15033032489/yulongyao/releases)。打开下载的 HTML 即可游玩。渲染、绘制与合成都在本地进行。第三方程序和字体许可见 [NOTICES](NOTICES.txt)。
