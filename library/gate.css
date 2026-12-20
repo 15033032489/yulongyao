@@ -1,0 +1,20 @@
+#embark{position:fixed;inset:0;display:grid;place-items:center;z-index:2147483640;
+  background:#060e24;color:#fff2d7;font-family:"Cloud","Tide","Noto Serif SC","Songti SC",serif;
+  text-align:center;overflow:hidden;opacity:1;transition:opacity .49s}
+#embark.sailed{opacity:0;pointer-events:none}
+#embark>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.66;
+  filter:blur(3px);transform:scale(1.03);pointer-events:none}
+#embark::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#080a23b1,#050f2161 53%,#000b2191),linear-gradient(transparent 0%,#070c20b7 100%)}
+#embark>div{position:relative;z-index:2;align-self:center;margin-top:9vh;padding:0 10px;font-size:clamp(12px,2vw,19px);text-shadow:0 3px 17px #000925}
+#embark h1{margin:0;color:#ffebbd;line-height:1.57;font-family:"Trail","Brush","KaiTi","STKaiti",serif;font-size:clamp(31px,7.39vw,111px);font-weight:400;letter-spacing:.057em}
+#embark p{margin:1.31em auto 2.31em;line-height:1.91;letter-spacing:.127em;max-width:27em;text-wrap:balance}
+#embark small{font-size:12px;letter-spacing:.17em;color:#ffead2df;display:block;line-height:1.97}
+#embark progress{appearance:none;display:block;background:#fff2c333;border:none;width:min(71vw,321px);height:2px;
+  margin:11px auto 13px;border-radius:1px;overflow:hidden}
+#embark progress::-webkit-progress-bar{background:none}
+#embark progress::-webkit-progress-value{background:#ffdf93;box-shadow:0 0 9px #ffba75;transition:width .3s}
+#embark progress::-moz-progress-bar{background:#ffdf93}
+#embark button{background:#161b2d71;border:1px solid #ffe3a789;color:#ffedcf;margin:1em auto;padding:.79em 1.79em;
+  font-family:inherit;font-size:15px;letter-spacing:.13em;border-radius:3em}
+#embark [hidden]{display:none}
+@media(max-height:391px){#embark h1{font-size:39px}#embark p{margin:.79em auto}#embark>div{margin:0}}
