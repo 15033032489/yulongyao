@@ -2,7 +2,7 @@
 // inside the original player, so a link to a particular drawing still works.
 (()=>{
    const page=document.documentElement;
-   const Whale=page.dataset.screen==='pages';
+   const title=document.title;
    const entry=page.dataset.screen;
    const layer=document.getElementById('embark');
    const progress=layer.querySelector('progress');
@@ -77,6 +77,18 @@
       await Promise.all([task(),task(),task(),task()]);
       page.dataset.network='ready';
       await new Promise(resolve=>requestAnimationFrame(resolve));
+      if(['paint','roam','program'].includes(page.dataset.entry)&&!location.search.includes('scene=')&&!location.hash){
+         // The shared engine initially retitles these scenes with their parent film.
+         // Use the title of the direct link until the guest makes the first choice.
+         const node=document.querySelector('title'),watch=new MutationObserver(()=>{
+            if(document.title!==title)document.title=title;
+         });
+         watch.observe(node,{childList:true,characterData:true,subtree:true});
+         const stop=()=>watch.disconnect();
+         addEventListener('pointerdown',stop,{once:true,capture:true});
+         addEventListener('keydown',stop,{once:true,capture:true});
+         setTimeout(stop,22000);
+      }
       openNight(data);
       close();
    };
