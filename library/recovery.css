@@ -1,0 +1,148 @@
+/* Deliberately scoped. Nothing on a playing movie depends on this sheet. */
+html[data-huiwan],html[data-huiwan] body{touch-action:auto}
+html[data-huiwan] body>#show,
+html[data-huiwan] body>#embark,
+html[data-huiwan] body>#canal{display:none!important}
+#huiwan-rescue,#huiwan-rescue .hw-page,#huiwan-rescue .hw-art,#huiwan-rescue::after{
+  top:0;left:0;right:0;bottom:0;
+}
+#huiwan-rescue{
+  position:fixed;inset:0;z-index:2147483647;color:#fff1d0;background:#071128;
+  font:500 16px/1.65 Song,Cloud,"Songti SC",serif;
+  -webkit-text-size-adjust:100%;text-size-adjust:100%;text-align:left;
+  pointer-events:auto;touch-action:auto;isolation:isolate;
+}
+#huiwan-rescue .hw-art,#huiwan-rescue::after{
+  display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;
+}
+#huiwan-rescue .hw-art{z-index:-2;object-position:60% 50%}
+#huiwan-rescue::after{
+  content:"";z-index:-1;
+  background:linear-gradient(90deg,#040b20f7,#030a20db 23%,#03092095 45%,#06102727 82%),
+             linear-gradient(0deg,#02092397,transparent 41%,#03102230);
+}
+#huiwan-rescue .hw-page{
+  display:flex;flex-direction:column;align-items:flex-start;gap:1.8em;
+  overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  padding:24px;
+  padding:max(3.9vh,16px,env(safe-area-inset-top)) max(25px,env(safe-area-inset-right)) max(29px,8vh,env(safe-area-inset-bottom)) max(7.25vw,25px,env(safe-area-inset-left));
+  position:absolute;inset:0;
+}
+#huiwan-rescue a,#huiwan-rescue button{
+  display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;
+  gap:.58em;min-height:44px;margin:0;padding:0;border:0;background:none;
+  font:inherit;line-height:1.3;letter-spacing:.08em;text-decoration:none;
+  color:#ffedc8;cursor:pointer;touch-action:manipulation;
+  transition:color .25s,background .25s,transform .25s;
+}
+#huiwan-rescue :is(a,button,input):focus-visible{outline:2px solid #ffe8b3;outline-offset:4px}
+#huiwan-rescue svg{
+  display:block;fill:none;width:1.28em;height:1.28em;stroke:currentColor;
+  stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5;
+}
+#huiwan-rescue .hw-home,#huiwan-rescue .hw-copy{
+  font-size:14px;font-weight:640;letter-spacing:.12em;text-shadow:0 1px 7px #060923;
+}
+#huiwan-rescue .hw-bill{
+  width:100%;max-width:50rem;margin:auto 0;flex-shrink:0;
+  text-shadow:0 2px 16px #000923,0 0 9px #02081e;
+}
+#huiwan-rescue .hw-brand{
+  display:flex;align-items:center;gap:.97em;padding-left:.16em;
+  font-size:14px;letter-spacing:.31em;color:#ffda91;font-weight:660;
+}
+#huiwan-rescue .hw-brand::after{
+  content:"";width:5em;height:1px;background:linear-gradient(90deg,#ffdb8eba,transparent)
+}
+#huiwan-rescue h1{
+  font:400 58px/1.25 Hand,Trail,"Kaiti SC",KaiTi,serif;letter-spacing:.035em;
+  font-size:clamp(42px,min(8.25vw,13vh),122px);
+  margin:.19em 0 .24em -.017em;
+}
+#huiwan-rescue[data-art=spring] h1{font-size:clamp(26px,min(6.8vw,11vh),100px)}
+#huiwan-rescue p{
+  font:inherit;color:#f2f1ed;letter-spacing:.05em;line-height:1.95;
+  font-size:clamp(15px,1.12vw,20px);margin:0 0 1.95em;
+  max-width:23em;text-wrap:pretty;
+}
+#huiwan-rescue .hw-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.86em}
+#huiwan-rescue .hw-actions>*{
+  padding:.9em 1.65em;min-height:48px;border-radius:100px;
+  border:1px solid #ffdf9d7a;background:#02092673;font-weight:680;
+  text-shadow:none;font-size:clamp(15px,1.05vw,20px);
+}
+#huiwan-rescue .hw-actions .hw-play{
+  background:linear-gradient(105deg,#fff1cb,#ffd590);border-color:transparent;
+  color:#34250e;padding-inline:2.1em;box-shadow:0 8px 31px -10px #d6a56f45;
+}
+#huiwan-rescue .hw-play svg{fill:currentColor;stroke-width:.7}
+#huiwan-rescue .hw-share{
+  display:flex;align-items:center;gap:0 1.5em;flex-wrap:wrap;color:#dfe6f8;
+  font-size:13px;letter-spacing:.07em;margin:1.1em 0 0 .1em;
+}
+#huiwan-rescue .hw-share .hw-copy{color:#e1e7f6}
+#huiwan-rescue input{
+  display:block;font:16px/1.5 system-ui,sans-serif;
+  background:#08122de6;color:#fff9e6;border:1px solid #ffedc687;border-radius:6px;
+  margin:.4em 0 0;padding:.5em .8em;width:min(100%,28em);
+  user-select:text;-webkit-user-select:text;touch-action:auto;
+}
+@media(hover:hover){
+  #huiwan-rescue :is(a,button):hover{color:white;transform:translateY(-2px)}
+  #huiwan-rescue .hw-actions .hw-play:hover{background:#fff1cd}
+  #huiwan-rescue .hw-actions .hw-retry:hover{background:#343243cc}
+}
+@media(max-aspect-ratio:10/11){
+  #huiwan-rescue::after{
+    background:linear-gradient(0deg,#030b20 5%,#050b20f2 24%,#030b20d6 45%,#040c2073 61%,#05091d1f 77%,#03092090 100%);
+  }
+  #huiwan-rescue .hw-art{
+    height:69%;object-position:50% 40%;
+    -webkit-mask-image:linear-gradient(0deg,transparent,#000 23%);
+    mask-image:linear-gradient(0deg,transparent,#000 23%);
+  }
+  #huiwan-rescue[data-art=rain] .hw-art{object-position:49% 39%}
+  #huiwan-rescue[data-art=ride] .hw-art{object-position:39% 40%}
+  #huiwan-rescue[data-art=crossing] .hw-art{object-position:56% 40%}
+  #huiwan-rescue[data-art=sea] .hw-art{object-position:44% 41%}
+  #huiwan-rescue .hw-page{gap:max(31px,19vh)}
+  #huiwan-rescue .hw-bill{margin:auto 0 0}
+  #huiwan-rescue h1{font-size:clamp(46px,15.4vw,94px)}
+  #huiwan-rescue[data-art=spring] h1{font-size:11vw}
+}
+@media(max-width:525px){
+  #huiwan-rescue .hw-actions{gap:.63em}
+  #huiwan-rescue .hw-actions>*,#huiwan-rescue .hw-actions .hw-play{
+    padding:.77em .6em;flex:1 0 7.2em;
+  }
+  #huiwan-rescue .hw-share{margin-top:.65em}
+  #huiwan-rescue .hw-share .hw-copy{font-size:13px}
+  #huiwan-rescue .hw-brand{font-size:12px}
+  #huiwan-rescue p{margin-bottom:1.46em}
+}
+@media(max-height:640px){
+  #huiwan-rescue .hw-page{
+    gap:1.21em;padding-top:max(10px,env(safe-area-inset-top));
+    padding-bottom:max(14px,env(safe-area-inset-bottom));
+  }
+  #huiwan-rescue .hw-brand{display:none}
+  #huiwan-rescue p{font-size:14px;line-height:1.75;margin-bottom:1.1em}
+  #huiwan-rescue .hw-share{margin-top:.45em}
+  #huiwan-rescue .hw-actions>*,#huiwan-rescue .hw-actions .hw-play{min-height:44px;padding:.76em 1em}
+  #huiwan-rescue h1{margin:.05em 0 .23em}
+}
+@media(max-height:400px) and (orientation:landscape){
+  #huiwan-rescue .hw-page{gap:.47em}
+  #huiwan-rescue .hw-bill{margin-block:auto}
+  #huiwan-rescue .hw-share{
+    position:absolute;right:max(7vw,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));
+    margin:0;flex-direction:row-reverse;
+  }
+  #huiwan-rescue .hw-share .hw-copy{background:#020a2073;border-radius:44px;padding:0 .94em}
+  #huiwan-rescue .hw-share span{font-size:12px}
+  #huiwan-rescue input{max-width:85vw}
+  #huiwan-rescue p{max-width:30em}
+}
+@media(prefers-reduced-motion:reduce){
+  #huiwan-rescue :is(a,button){transition:none;transform:none!important}
+}

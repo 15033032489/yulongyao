@@ -1,3 +1,22 @@
+# 洄湾夜航
+
+[**打开十部作品与原声选集**](https://15033032489.github.io/yulongyao/collection/)　·　[原声馆](https://15033032489.github.io/yulongyao/collection/?view=music)
+
+支持单独分享、浏览器本地收藏，以及无需 WebGL 的配乐剧照预览。
+
+| 作品 | 形式 | 轻量预览 |
+| --- | --- | --- |
+| [万灯渡](https://15033032489.github.io/yulongyao/) | 互动电影 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=crossing) |
+| [雨龙谣](https://15033032489.github.io/yulongyao/rain/) | 互动电影 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=rain) |
+| [借月](https://15033032489.github.io/yulongyao/moon/) | 互动短片 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=moon) |
+| [倒悬海](https://15033032489.github.io/yulongyao/sea/) | 互动电影 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=sea) |
+| [一张去春天的票](https://15033032489.github.io/yulongyao/spring/) | 互动电影 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=spring) |
+| [末班鲸](https://15033032489.github.io/yulongyao/whale/) | 互动绘本 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=whale) |
+| [一笔生鹿](https://15033032489.github.io/yulongyao/deer/) | 互动绘画 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=deer) |
+| [画山海](https://15033032489.github.io/yulongyao/paint/) | 互动绘画 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=paint) |
+| [自由骑龙](https://15033032489.github.io/yulongyao/ride/) | 自由飞行 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=ride) |
+| [夜航画外篇](https://15033032489.github.io/yulongyao/nights/) | 夜航番外 | [配乐剧照](https://15033032489.github.io/yulongyao/collection/?preview=nights) |
+
 # 万灯渡 · 雨龙谣
 
 [**进入互动电影**](https://15033032489.github.io/yulongyao/)　·　[流萤](https://15033032489.github.io/yulongyao/?scene=fireflies)　·　[叩窗](https://15033032489.github.io/yulongyao/?scene=window)　·　[在云里画一道闪电](https://15033032489.github.io/yulongyao/?scene=storm)　·　[托起黎明](https://15033032489.github.io/yulongyao/?scene=dawn)

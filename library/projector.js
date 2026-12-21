@@ -1,6 +1,7 @@
 // A byte-for-byte loader for the early offline films. The URL is read
 // inside the original player, so a link to a particular drawing still works.
 (()=>{
+   if(window.huiwanFallback)return;
    const page=document.documentElement;
    const title=document.title;
    const entry=page.dataset.screen;
@@ -22,6 +23,7 @@
       phase.textContent='请检查网络后再试一次';
       progress.hidden=true;
       page.dataset.network='retry';
+      window.huiwanRecover?.('network');
    }
    failure.onclick=()=>location.reload();
    async function fetchBlock(path,decode){
